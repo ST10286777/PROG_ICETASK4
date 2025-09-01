@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\keira\\prog7312-ice-task-4-ST10407732\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{72E0CFEF-FA16-4FB0-995C-F91E2B38220C}|ProductInventoryManager.csproj|c:\\users\\keira\\prog7312-ice-task-4-st10407732\\core\\inventorymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72E0CFEF-FA16-4FB0-995C-F91E2B38220C}|ProductInventoryManager.csproj|solutionrelative:core\\inventorymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72E0CFEF-FA16-4FB0-995C-F91E2B38220C}|ProductInventoryManager.csproj|c:\\users\\keira\\prog7312-ice-task-4-st10407732\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72E0CFEF-FA16-4FB0-995C-F91E2B38220C}|ProductInventoryManager.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72E0CFEF-FA16-4FB0-995C-F91E2B38220C}|ProductInventoryManager.csproj|c:\\users\\keira\\prog7312-ice-task-4-st10407732\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72E0CFEF-FA16-4FB0-995C-F91E2B38220C}|ProductInventoryManager.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72E0CFEF-FA16-4FB0-995C-F91E2B38220C}|ProductInventoryManager.csproj|c:\\users\\keira\\prog7312-ice-task-4-st10407732\\core\\add iinventorymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72E0CFEF-FA16-4FB0-995C-F91E2B38220C}|ProductInventoryManager.csproj|solutionrelative:core\\add iinventorymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 36,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "InventoryManager.cs",
+              "DocumentMoniker": "C:\\Users\\keira\\prog7312-ice-task-4-ST10407732\\Core\\InventoryManager.cs",
+              "RelativeDocumentMoniker": "Core\\InventoryManager.cs",
+              "ToolTip": "C:\\Users\\keira\\prog7312-ice-task-4-ST10407732\\Core\\InventoryManager.cs",
+              "RelativeToolTip": "Core\\InventoryManager.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAACIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T08:13:23.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Add IInventoryManager.cs",
+              "DocumentMoniker": "C:\\Users\\keira\\prog7312-ice-task-4-ST10407732\\Core\\Add IInventoryManager.cs",
+              "RelativeDocumentMoniker": "Core\\Add IInventoryManager.cs",
+              "ToolTip": "C:\\Users\\keira\\prog7312-ice-task-4-ST10407732\\Core\\Add IInventoryManager.cs",
+              "RelativeToolTip": "Core\\Add IInventoryManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T08:12:15.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\keira\\prog7312-ice-task-4-ST10407732\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "C:\\Users\\keira\\prog7312-ice-task-4-ST10407732\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T08:09:02.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\keira\\prog7312-ice-task-4-ST10407732\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\keira\\prog7312-ice-task-4-ST10407732\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAAAHMAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T08:07:09.574Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
